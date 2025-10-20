@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+    line-height: 1.5;
+}
+
+.heroSection .swiper-pagination {
+    padding-bottom: 4px !important;
+}
+
+.custom-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.custom-pagination .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    background-color: #E08282;
+    border-radius: 9999px;
+    opacity: 0.2;
+    transition: all 0.3s ease;
+}
+
+.custom-pagination .swiper-pagination-bullet-active {
+    width: 24px;
+    background-color: #E08282;
+    opacity: 1;
+}
